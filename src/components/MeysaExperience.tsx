@@ -64,6 +64,7 @@ export function MeysaExperience() {
 
   const handleSelectService = (nextId: MeysaServiceId) => {
     setServiceId(nextId);
+    window.dispatchEvent(new CustomEvent("lenis-scroll-to", { detail: 0 }));
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
@@ -659,7 +660,8 @@ export function MeysaExperience() {
                   type="button"
                   onClick={() => {
                     setServiceId(s.id);
-                    window.scrollTo({ top: 0, behavior: "smooth" });
+                    window.dispatchEvent(new CustomEvent("lenis-scroll-to", { detail: 0 }));
+    window.scrollTo({ top: 0, behavior: "smooth" });
                   }}
                   className={`group flex flex-col overflow-hidden rounded-2xl border text-left transition-all cursor-pointer ${
                     current ? "border-forest bg-stone-warm" : "border-forest/12 bg-linen hover:border-forest/45"
