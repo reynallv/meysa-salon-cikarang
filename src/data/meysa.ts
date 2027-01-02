@@ -55,7 +55,7 @@ export const MEYSA_SERVICES: MeysaService[] = [
     name: "Hair Studio",
     tagline: "Precision cut. Healthy gloss.",
     summary:
-      "Layanan paling dicari di Cikarang Baru — mulai dari potong rambut presisi, hair coloring, keratin smoothing, hingga creambath nutrisi oleh stylist berpengalaman.",
+      "Layanan paling dicari di Cikarang Baru, mulai dari potong rambut presisi, hair coloring, keratin smoothing, hingga creambath nutrisi oleh stylist berpengalaman.",
     accent: "#CC4472",
     accentSoft: "rgba(204, 68, 114, 0.15)",
     image: "/images/meysa-hair.jpg",
@@ -123,7 +123,7 @@ export const MEYSA_SERVICES: MeysaService[] = [
     ],
     sensoryHeadline: ["Deep Cleanse.", "Zero Rush."],
     sensoryLine:
-      "Ruang perawatan bersih dengan sentuhan terapis lembut — kulit terasa lega, lembap, dan segar seketika.",
+      "Ruang perawatan bersih dengan sentuhan terapis lembut, kulit terasa lega, lembap, dan segar seketika.",
     highlights: [
       { label: "Hygienic Tools", desc: "Peralatan facial disterilkan rutin demi kenyamanan kulit sensitif." },
       { label: "Soothing Face Massage", desc: "Pijatan wajah membantu relaksasi otot dan melancarkan sirkulasi." },
@@ -178,7 +178,7 @@ export const MEYSA_SERVICES: MeysaService[] = [
     ],
     sensoryHeadline: ["Quiet Hands.", "Full Reset."],
     sensoryLine:
-      "Terapis fokus penuh melayani tanpa kebisingan — jeda pemulihan yang tenang di tengah kesibukan Cikarang.",
+      "Terapis fokus penuh melayani tanpa kebisingan, jeda pemulihan yang tenang di tengah kesibukan Cikarang.",
     highlights: [
       { label: "Professional Etiquette", desc: "Terapis menjaga ketenangan ruang agar Anda benar-benar bisa beristirahat." },
       { label: "Aromatic Oils", desc: "Pilihan minyak pijat hangat yang menenangkan otot tegang." },
@@ -212,7 +212,7 @@ export const MEYSA_SERVICES: MeysaService[] = [
       { id: "msg-lulur", label: "Body Massage + Lulur Spa", subtitle: "Relaksasi otot sekaligus eksfoliasi halus", duration: "90 min" },
       { id: "msg-complete", label: "Me-Time Spa + Creambath", subtitle: "Paket pemulihan lengkap dari ujung kepala hingga kaki", duration: "120 min" },
     ],
-    note: "Tersedia hingga pukul 21:00 WIB — ideal untuk relaksasi sepulang kerja",
+    note: "Tersedia hingga pukul 21:00 WIB, ideal untuk relaksasi sepulang kerja",
   },
   {
     id: "makeup",
@@ -220,7 +220,7 @@ export const MEYSA_SERVICES: MeysaService[] = [
     name: "Nails & Makeup",
     tagline: "Polished details. Event ready.",
     summary:
-      "Perawatan kuku manicure-pedicure hingga riasan wajah profesional untuk wisuda, lamaran, dan acara spesial — tampil percaya diri tanpa repot.",
+      "Perawatan kuku manicure-pedicure hingga riasan wajah profesional untuk wisuda, lamaran, dan acara spesial, tampil percaya diri tanpa repot.",
     accent: "#B83B68",
     accentSoft: "rgba(184, 59, 104, 0.15)",
     image: "/images/meysa-makeup.jpg",
@@ -233,7 +233,7 @@ export const MEYSA_SERVICES: MeysaService[] = [
     ],
     sensoryHeadline: ["Event Ready.", "One Address."],
     sensoryLine:
-      "Dari tatanan rambut, kuku rapi, hingga makeup tahan lama — semua tersedia di satu salon terpercaya di Mekarmukti.",
+      "Dari tatanan rambut, kuku rapi, hingga makeup tahan lama, semua tersedia di satu salon terpercaya di Mekarmukti.",
     highlights: [
       { label: "Long-Lasting Makeup", desc: "Complexion halus yang menyatu dengan warna kulit dan tahan seharian." },
       { label: "Hairdo & Hijabdo", desc: "Penataan rambut atau hijab rapi menyempurnakan busana acara Anda." },

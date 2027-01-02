@@ -209,7 +209,7 @@ export function MeysaExperience() {
     service.options.find((o) => o.id === selectedOptionId) ?? service.options[0];
 
   const whatsappBookingUrl = useMemo(() => {
-    const msg = `Halo Meysa Salon Cikarang, saya ingin reservasi slot ${service.name} — ${selectedOption.label} (${selectedOption.duration}) agar tidak antre. Jadwal pilihan: ${preferredDay}, ${preferredTime}.`;
+    const msg = `Halo Meysa Salon Cikarang, saya ingin reservasi slot ${service.name}, ${selectedOption.label} (${selectedOption.duration}) agar tidak antre. Jadwal pilihan: ${preferredDay}, ${preferredTime}.`;
     return `${MEYSA_INFO.whatsappHref}?text=${encodeURIComponent(msg)}`;
   }, [service.name, selectedOption, preferredDay, preferredTime]);
 
@@ -777,7 +777,7 @@ export function MeysaExperience() {
           <div className="lg:col-span-7">
             <div className="overflow-hidden rounded-3xl border border-linen/25 bg-charcoal">
               <iframe
-                title="Peta Lokasi Meysa Salon Cikarang — Jl. Kedasih Raya No. 110, Mekarmukti"
+                title="Peta Lokasi Meysa Salon Cikarang, Jl. Kedasih Raya No. 110, Mekarmukti"
                 src="https://maps.google.com/maps?q=Meysa+Salon+Jl+Kedasih+Raya+No+110+Mekarmukti+Cikarang+Utara&t=&z=16&ie=UTF8&iwloc=&output=embed"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
@@ -841,7 +841,7 @@ export function MeysaExperience() {
             if (s.includes("antre") || s.includes("queue") || s.includes("book") || s.includes("slot")) {
               return l === "id"
                 ? `Karena Meysa Salon ramai terutama di akhir pekan, silakan booking slot H-1 via WhatsApp ${MEYSA_INFO.whatsappDisplay} agar langsung dilayani.`
-                : `Weekends get busy at Meysa Salon — reserve your slot in advance via WhatsApp at ${MEYSA_INFO.whatsappDisplay} to skip the queue.`;
+                : `Weekends get busy at Meysa Salon, reserve your slot in advance via WhatsApp at ${MEYSA_INFO.whatsappDisplay} to skip the queue.`;
             }
             if (s.includes("lokasi") || s.includes("alamat") || s.includes("location") || s.includes("jam")) {
               return l === "id"
